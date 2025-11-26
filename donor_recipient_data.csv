@@ -1,0 +1,5 @@
+donor_blood_type,recipient_blood_type,donor_organ_type,recipient_organ_type,age_difference,distance_km,urgency_score,MATCH
+A,A,Kidney,Kidney,10,22,8,1
+O,AB,Liver,Liver,30,350,4,0
+B,O,Heart,Heart,5,125,9,1
+AB,A,Kidney,Kidney,25,75,3,0
